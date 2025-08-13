@@ -1,0 +1,35 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.so
+*.a
+*.pdb
+*.ilk
+*.exp
+*.log
+*.map
+*.tlog
+*.idb
+*.ipch
+_deps/
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# Editor/IDE specific files
+.vscode/ # VS Code
+.idea/ # IntelliJ IDEA
+*.swp # Vim swap files
+*~ # Emacs backup files
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows

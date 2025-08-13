@@ -1,0 +1,4 @@
+// This is another test file
+let a = 5;
+let b = 3;
+print a * b;
